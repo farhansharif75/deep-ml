@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:26:02.127Z",
+  "generated_at": "2026-12-02T07:26:24.716Z",
   "items": {
     "problem:1075": {
       "kind": "problem",
@@ -23,7 +23,7 @@
       "url": "https://www.deep-ml.com/problems/1076",
       "path": "problems/1076-backpropagation-gradients-for-a-dense-layer",
       "first_solved_at": "2026-12-02T07:26:01.268Z",
-      "last_pushed_at": "2026-12-02T07:26:01.268Z",
+      "last_pushed_at": "2026-12-02T07:26:24.095Z",
       "language": "python",
       "lines": 21
     }
