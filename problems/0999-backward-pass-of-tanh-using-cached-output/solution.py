@@ -10,4 +10,4 @@ def tanh_backward(h: np.ndarray, dh: np.ndarray) -> np.ndarray:
     Returns:
         dz: numpy array, gradient dL/dz (same shape as h)
     """
-    return dh * (1 - h**2)
+    return dh * (1 - h ** 2)
