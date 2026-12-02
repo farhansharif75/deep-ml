@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:13:41.211Z",
+  "generated_at": "2026-12-02T12:11:04.137Z",
   "items": {
     "problem:1075": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-02T08:13:40.586Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:127": {
+      "kind": "problem",
+      "id": "127",
+      "title": "Find Captain Redbeard's Hidden Treasure",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/127",
+      "path": "problems/0127-find-captain-redbeard-s-hidden-treasure",
+      "first_solved_at": "2026-12-02T12:11:03.473Z",
+      "last_pushed_at": "2026-12-02T12:11:03.473Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
