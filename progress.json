@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:16:04.434Z",
+  "generated_at": "2026-12-02T13:20:27.902Z",
   "items": {
     "problem:1075": {
       "kind": "problem",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-02T12:15:16.121Z",
       "language": "python",
       "lines": 2
+    },
+    "problem:264": {
+      "kind": "problem",
+      "id": "264",
+      "title": "Implement the Tanh Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/264",
+      "path": "problems/0264-implement-the-tanh-activation-function",
+      "first_solved_at": "2026-12-02T13:20:27.393Z",
+      "last_pushed_at": "2026-12-02T13:20:27.393Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
