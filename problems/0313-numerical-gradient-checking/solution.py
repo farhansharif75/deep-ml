@@ -1,5 +1,4 @@
 import numpy as np
-
 def numerical_gradient_check(f, x, analytical_grad, epsilon=1e-7):
     """
     Perform numerical gradient checking using centered finite differences.
