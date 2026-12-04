@@ -30,12 +30,12 @@ class Value:
     def backward(self):
         self.grad = 1
         topological_order, visited = [], set()
-        def build_topo(v):
+        def build_topo(v): # via Depth-First Search (DFS)
             if v not in visited:
                 visited.add(v)
                 for parent in v._prev:
                     build_topo(parent)
                 topological_order.append(v)
-        build_topo(self)
+        build_topo(self) # build graph from last node backwards
         for v in reversed(topological_order):
             v._backward()
