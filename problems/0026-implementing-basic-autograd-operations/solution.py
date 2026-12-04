@@ -36,6 +36,6 @@ class Value:
                 for parent in v._prev:
                     build_topo(parent)
                 topological_order.append(v)
-        build_topo(self) # build graph from last node backwards
+        build_topo(self) # post-order DFS: parents are listed before nodes that depend on them
         for v in reversed(topological_order):
             v._backward()
