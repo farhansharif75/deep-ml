@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:28:26.490Z",
+  "generated_at": "2026-12-07T05:40:18.086Z",
   "items": {
     "problem:1075": {
       "kind": "problem",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2026-12-04T18:28:26.994Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1995": {
+      "kind": "problem",
+      "id": "1995",
+      "title": "Train a Tiny MLP on Your Value Engine",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1995",
+      "path": "problems/1995-train-a-tiny-mlp-on-your-value-engine",
+      "first_solved_at": "2026-12-07T05:40:17.451Z",
+      "last_pushed_at": "2026-12-07T05:40:17.451Z",
+      "language": "python",
+      "lines": 139
     }
   }
 }
