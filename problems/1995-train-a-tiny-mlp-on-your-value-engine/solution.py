@@ -129,11 +129,11 @@ def train(model, xs, ys, steps, lr):
     losses = []
     for _ in range(steps):
         preds = [model(x) for x in xs]
-        for param in model.parameters():
+        for param in model.parameters(): # zero grad for each model param before calling .backward
             param.grad = 0
         loss = sum([(pred - y) ** 2 for pred, y in zip(preds, ys)])
         losses.append(loss.data)
-        loss.backward()
+        loss.backward() # call .backward to use autograd for backprop
         for param in model.parameters():
-            param.data -= lr * param.grad
+            param.data -= lr * param.grad # gradient descent step for each param, using .grad for each param
     return losses
